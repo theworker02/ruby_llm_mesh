@@ -5,11 +5,11 @@
 **Default branch:** `main`  
 **Primary language:** Ruby  
 **Status:** Diligence briefing only. **No acquisition has occurred** by virtue of this file.  
-**License:** Proprietary â€” sale, written commercial license, or completed asset transfer required (see root `LICENSE`).  
+**License:** [MIT](./LICENSE).
 **Valuation:** Not stated.  
 **Contact:** GitHub [@theworker02](https://github.com/theworker02) Â· [thanks.dev/u/gh/theworker02](https://thanks.dev/u/gh/theworker02)
 
-> Cloning or forking this repository does **not** grant production, redistribution, SaaS, OEM, or commercial rights.
+> The MIT License permits production use, redistribution, SaaS, OEM and commercial use.
 
 ---
 
@@ -17,7 +17,7 @@
 
 <img src="assets/logo.png" alt="ruby_llm_mesh logo" width="160" /> Sovereign multi-provider AI mesh for Ruby &amp; Rails<br/> <code>AiAgentRouter</code> Ã‚Â· native FFI core Ã‚Â· circuit breaking Ã‚Â· cloud failover
 
-**Why a buyer cares:** Ã¢â€ â€™ ext/chimera_core/target/release/libchimera_core.so (or .dylib / .dll) packages transferable product IP â€” source, docs, in-repo brand assets, and a diligence room under `docs/acquisition/` â€” under a clear proprietary posture so diligence can proceed without mistaking the repo for open source.
+**Why a buyer cares:** The source, documentation, brand assets and diligence materials in `docs/acquisition/` are available for review. The software uses the MIT License.
 
 ---
 
@@ -28,7 +28,7 @@
 | Product | Ã¢â€ â€™ ext/chimera_core/target/release/libchimera_core.so (or .dylib / .dll) |
 | Repo | `theworker02/ruby_llm_mesh` |
 | Language | Ruby |
-| Open source? | **No** â€” proprietary |
+| Open source? | Yes, MIT |
 | Rightsholder | theworker02 |
 | Diligence pack | `docs/acquisition/` |
 
@@ -47,7 +47,7 @@
 
 ## 3. Problem / opportunity
 
-Teams evaluating Ã¢â€ â€™ ext/chimera_core/target/release/libchimera_core.so (or .dylib / .dll) typically need either (a) a commercial right to run or embed it, or (b) outright ownership of the Product IP for strategic build-out. Public GitHub visibility without a proprietary license creates false assumptions about free production use. This brief and the linked data room make the commercial path explicit.
+Teams can run or embed the software under the MIT License. This brief and the linked data room cover the separate option of acquiring product assets.
 
 ---
 
@@ -157,7 +157,7 @@ Commercial terms (price, earnouts, escrow) are negotiated under NDA with counsel
 
 | Document | Purpose |
 |----------|---------|
-| `LICENSE` | Proprietary â€” no default grant |
+| `LICENSE` | MIT License |
 | `docs/acquisition/README.md` | Data-room index |
 | `docs/acquisition/EXECUTIVE_SUMMARY.md` | One-page thesis |
 | `README.md` | Product overview |
